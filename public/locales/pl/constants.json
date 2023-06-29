@@ -1,0 +1,23 @@
+{
+  "DARK": "Ciemny",
+  "FEEDBACK_MESSAGE": "Ten przycisk udostępnia programistom wyniki wykonania.",
+  "FEEDBACK_SUBMITTED_TOAST": "Dziękuję! ",
+  "GPT_4_WARNING": "🚨 KORZYSTANIE Z GPT-4 POTENCJALNIE KOSZTUJE, WIĘC MONITORUJ SWOJE KOSZTY!",
+  "INFINITY": "Nieskończoność",
+  "LIGHT": "Światło",
+  "SYSTEM": "System",
+  "UNTIL_ALL_TASKS_COMPLETED": "Do zakończenia wszystkich zadań",
+  "NOTIFICATION": "Powiadomienie",
+  "NOTIFICATION_LABEL": "🔔 Wszystkie zadania zakończone",
+  "NOTIFICATION_TITLE": "Zadanie zakończone!",
+  "NOTIFICATION_NOT_SUPPORTED": "Ta przeglądarka nie obsługuje powiadomień na pulpicie.",
+  "NOTIFICATION_DINIED": "Odmówiłeś zgody na powiadomienia. Proszę zezwolić na to w ustawieniach przeglądarki.",
+  "FIRST_TASK_PLACEHOLDER": "Przygotuj listę zadań",
+  "ALERT_GPT_4_DISABLED": "Twój klucz API nie ma praw dostępu do GPT-4. Proszę wybrać inny model niż GPT-4 i uruchomić go.",
+  "USER_INPUT_PLACEHOLDER": "Wprowadź swoją odpowiedź tutaj...",
+  "ERROR_CREATING_TASKS": "Błąd podczas tworzenia zadań",
+  "EXAMPLE_OBJECTIVE_1": "Napisz raport pogodowy na najbliższe 3 dni w Paryżu.",
+  "EXAMPLE_OBJECTIVE_2": "Zbadaj model gpt-3.5-turbo-0613",
+  "EXAMPLE_OBJECTIVE_3": "Raportuj najnowsze wiadomości w ulubionej kategorii użytkownika.",
+  "EXAMPLES": "Przykłady"
+}

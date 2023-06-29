@@ -1,0 +1,23 @@
+{
+  "DARK": "Дарк",
+  "FEEDBACK_MESSAGE": "Ово дугме дели резултате извршења са програмером.",
+  "FEEDBACK_SUBMITTED_TOAST": "Хвала вам! ",
+  "GPT_4_WARNING": "🚨 КОРИШЋЕЊЕ ГПТ-4 ПОТЕНЦИЈАЛНО СКУПО ПА ПРАЋИТЕ СВОЈЕ ТРОШКОВЕ!",
+  "INFINITY": "Инфинити",
+  "LIGHT": "Светлост",
+  "SYSTEM": "Систем",
+  "UNTIL_ALL_TASKS_COMPLETED": "Док се сви задаци не заврше",
+  "NOTIFICATION": "Обавештење",
+  "NOTIFICATION_LABEL": "🔔 Сви задаци су завршени",
+  "NOTIFICATION_TITLE": "Задатак завршен!",
+  "NOTIFICATION_NOT_SUPPORTED": "Овај прегледач не подржава обавештења на радној површини.",
+  "NOTIFICATION_DINIED": "Одбили сте дозволу за обавештења. Дозволите то у подешавањима прегледача.",
+  "FIRST_TASK_PLACEHOLDER": "Razvijte listu zadataka.",
+  "ALERT_GPT_4_DISABLED": "Vaš API ključ nema pristupne dozvole za GPT-4. Molimo izaberite neki drugi model i pokrenite ga.",
+  "USER_INPUT_PLACEHOLDER": "Unesite svoj odgovor ovde...",
+  "ERROR_CREATING_TASKS": "Greška prilikom kreiranja zadataka",
+  "EXAMPLE_OBJECTIVE_1": "Напишите извештај о времену за следећа 3 дана у Паризу.",
+  "EXAMPLE_OBJECTIVE_2": "Istražite model gpt-3.5-turbo-0613",
+  "EXAMPLE_OBJECTIVE_3": "Prijavite najnovije vesti u korisnikovoj omiljenoj kategoriji",
+  "EXAMPLES": "Примери"
+}

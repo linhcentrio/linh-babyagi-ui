@@ -1,0 +1,23 @@
+{
+  "DARK": "مظلم",
+  "FEEDBACK_MESSAGE": "يشارك هذا الزر نتائج التنفيذ مع المطور.",
+  "FEEDBACK_SUBMITTED_TOAST": "شكرًا لك! ",
+  "GPT_4_WARNING": "🚨 استخدام GPT-4 باهظ التكلفة بشكل محتمل حتى تراقب تكاليفك!",
+  "INFINITY": "ما لا نهاية",
+  "LIGHT": "ضوء",
+  "SYSTEM": "نظام",
+  "UNTIL_ALL_TASKS_COMPLETED": "حتى تكتمل جميع المهام",
+  "NOTIFICATION": "إشعار",
+  "NOTIFICATION_LABEL": "🔔 تم إكمال جميع المهام",
+  "NOTIFICATION_TITLE": "اكتملت المهمة!",
+  "NOTIFICATION_NOT_SUPPORTED": "لا يدعم متصفح الويب هذا إشعارات سطح المكتب.",
+  "NOTIFICATION_DINIED": "رفضت إذن الإشعار. يرجى السماح به في إعدادات المتصفح.",
+  "FIRST_TASK_PLACEHOLDER": "تطوير قائمة المهام.",
+  "ALERT_GPT_4_DISABLED": "لا يحتوي مفتاح واجهة برمجة التطبيقات الخاص بك على حقوق الوصول إلى GPT-4. يرجى اختيار طراز آخر غير GPT-4 وتشغيله.",
+  "USER_INPUT_PLACEHOLDER": "ادخل إجابتك هنا...",
+  "ERROR_CREATING_TASKS": "خطأ في إنشاء المهام.",
+  "EXAMPLE_OBJECTIVE_1": "اكتب تقريرا عن حالة الطقس للأيام الثلاثة المقبلة في باريس.",
+  "EXAMPLE_OBJECTIVE_2": "قم بإجراء بحث عن النموذج gpt-3.5-turbo-0613",
+  "EXAMPLE_OBJECTIVE_3": "أبلغ عن أحدث الأخبار في فئة المفضلة للمستخدم",
+  "EXAMPLES": "أمثلة"
+}

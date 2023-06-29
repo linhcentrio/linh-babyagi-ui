@@ -1,0 +1,23 @@
+{
+  "DARK": "تاریک",
+  "FEEDBACK_MESSAGE": "این دکمه نتایج اجرا را با توسعه دهنده به اشتراک می گذارد.",
+  "FEEDBACK_SUBMITTED_TOAST": "متشکرم! ",
+  "GPT_4_WARNING": "🚨 استفاده از GPT-4 به طور بالقوه گران است، بنابراین بر هزینه های خود نظارت کنید!",
+  "INFINITY": "بی نهایت",
+  "LIGHT": "سبک",
+  "SYSTEM": "سیستم",
+  "UNTIL_ALL_TASKS_COMPLETED": "تا تمام وظایف",
+  "NOTIFICATION": "اطلاعیه",
+  "NOTIFICATION_LABEL": "🔔 همه کارها انجام شد",
+  "NOTIFICATION_TITLE": "کار انجام شد!",
+  "NOTIFICATION_NOT_SUPPORTED": "این مرورگر از اعلان‌های دسکتاپ پشتیبانی نمی‌کند.",
+  "NOTIFICATION_DINIED": "شما اجازه اعلان را رد کردید. لطفاً آن را در تنظیمات مرورگر مجاز کنید.",
+  "FIRST_TASK_PLACEHOLDER": "تهیه لیست وظایف",
+  "ALERT_GPT_4_DISABLED": "کلید API شما دسترسی لازم برای GPT-4 را ندارد. لطفاً یک مدل دیگر از GPT-4 انتخاب کنید و آن را اجرا کنید.",
+  "USER_INPUT_PLACEHOLDER": "لطفاً پاسخ خود را در اینجا وارد کنید...",
+  "ERROR_CREATING_TASKS": "خطا در ایجاد وظایف",
+  "EXAMPLE_OBJECTIVE_1": "نوشتن یک گزارش آب و هوای برای 3 روز آینده در پاریس",
+  "EXAMPLE_OBJECTIVE_2": "تحقیق مدل gpt-3.5-turbo-0613 را انجام دهید",
+  "EXAMPLE_OBJECTIVE_3": "گزارش آخرین اخبار در دسته‌بندی موردعلاقه کاربر را ارسال کنید.",
+  "EXAMPLES": "نمونه ها"
+}

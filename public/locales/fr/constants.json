@@ -1,0 +1,23 @@
+{
+  "DARK": "Sombre",
+  "FEEDBACK_MESSAGE": "Ce bouton partage les résultats d'exécution avec le développeur.",
+  "FEEDBACK_SUBMITTED_TOAST": "Merci! ",
+  "GPT_4_WARNING": "🚨 UTILISER GPT-4 POTENTIELLEMENT CHER ALORS SURVEILLEZ VOS COÛTS !",
+  "INFINITY": "Infini",
+  "LIGHT": "Lumière",
+  "SYSTEM": "Système",
+  "UNTIL_ALL_TASKS_COMPLETED": "Jusqu'à ce que toutes les tâches soient terminées",
+  "NOTIFICATION": "Notification",
+  "NOTIFICATION_LABEL": "🔔 Toutes les tâches terminées",
+  "NOTIFICATION_TITLE": "Tâche terminée !",
+  "NOTIFICATION_NOT_SUPPORTED": "Ce navigateur ne prend pas en charge les notifications de bureau.",
+  "NOTIFICATION_DINIED": "Vous avez refusé l'autorisation de notification. Veuillez l'autoriser dans les paramètres du navigateur.",
+  "FIRST_TASK_PLACEHOLDER": "Développer une liste de tâches.",
+  "ALERT_GPT_4_DISABLED": "Votre clef API n'a pas les droits d'accès à GPT-4. Veuillez sélectionner un modèle autre que GPT-4 et l'exécuter.",
+  "USER_INPUT_PLACEHOLDER": "Entrez votre réponse ici...",
+  "ERROR_CREATING_TASKS": "Erreur lors de la création des tâches",
+  "EXAMPLE_OBJECTIVE_1": "Rédigez un rapport météorologique pour les 3 prochains jours à Paris.",
+  "EXAMPLE_OBJECTIVE_2": "Recherchez le modèle gpt-3.5-turbo-0613",
+  "EXAMPLE_OBJECTIVE_3": "Signaler les dernières actualités dans la catégorie préférée de l'utilisateur.",
+  "EXAMPLES": "Exemples"
+}

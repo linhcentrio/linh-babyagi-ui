@@ -1,0 +1,23 @@
+{
+  "DARK": "มืด",
+  "FEEDBACK_MESSAGE": "ปุ่มนี้แชร์ผลการดำเนินการกับผู้พัฒนา",
+  "FEEDBACK_SUBMITTED_TOAST": "ขอบคุณ! ",
+  "GPT_4_WARNING": "🚨 การใช้ GPT-4 อาจมีราคาแพง ดังนั้นติดตามค่าใช้จ่ายของคุณ!",
+  "INFINITY": "อินฟินิตี้",
+  "LIGHT": "แสงสว่าง",
+  "SYSTEM": "ระบบ",
+  "UNTIL_ALL_TASKS_COMPLETED": "จนกว่างานทั้งหมดจะเสร็จสิ้น",
+  "NOTIFICATION": "การแจ้งเตือน",
+  "NOTIFICATION_LABEL": "🔔 ทุกงานเสร็จสิ้น",
+  "NOTIFICATION_TITLE": "งานเสร็จสิ้น!",
+  "NOTIFICATION_NOT_SUPPORTED": "เบราว์เซอร์นี้ไม่รองรับการแจ้งเตือนเดสก์ท็อป",
+  "NOTIFICATION_DINIED": "คุณปฏิเสธสิทธิ์ในการแจ้งเตือน กรุณาอนุญาตในการตั้งค่าเบราว์เซอร์",
+  "FIRST_TASK_PLACEHOLDER": "พัฒนารายการงาน",
+  "ALERT_GPT_4_DISABLED": "คีย์ API ของคุณไม่มีสิทธิ์เข้าถึง GPT-4 โปรดเลือกโมเดลอื่นๆนอกเหนือจาก GPT-4 และรันต่อไป",
+  "USER_INPUT_PLACEHOLDER": "กรอกคำตอบของคุณที่นี่ ...",
+  "ERROR_CREATING_TASKS": "การสร้างงานผิดพลาด",
+  "EXAMPLE_OBJECTIVE_1": "เขียนรายงานสภาพอากาศสำหรับ 3 วันถัดไปในปารีส",
+  "EXAMPLE_OBJECTIVE_2": "ค้นคว้าโมเดล gpt-3.5-turbo-0613",
+  "EXAMPLE_OBJECTIVE_3": "รายงานข่าวล่าสุดในหมวดหมู่ที่ผู้ใช้ชื่นชอบ",
+  "EXAMPLES": "ตัวอย่าง"
+}

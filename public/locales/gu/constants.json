@@ -1,0 +1,23 @@
+{
+  "DARK": "શ્યામ",
+  "FEEDBACK_MESSAGE": "આ બટન અમલીકરણ પરિણામોને વિકાસકર્તા સાથે શેર કરે છે.",
+  "FEEDBACK_SUBMITTED_TOAST": "આભાર! ",
+  "GPT_4_WARNING": "🚨 GPT-4 નો ઉપયોગ સંભવિત રૂપે ખર્ચાળ છે તેથી તમારા ખર્ચ પર નજર રાખો!",
+  "INFINITY": "અનંત",
+  "LIGHT": "પ્રકાશ",
+  "SYSTEM": "સિસ્ટમ",
+  "UNTIL_ALL_TASKS_COMPLETED": "જ્યાં સુધી તમામ કાર્યો પૂર્ણ ન થાય ત્યાં સુધી",
+  "NOTIFICATION": "નોટિફિકેશન",
+  "NOTIFICATION_LABEL": "🔔 બધા કામ પૂર્ણ થયા",
+  "NOTIFICATION_TITLE": "કામ પૂર્ણ!",
+  "NOTIFICATION_NOT_SUPPORTED": "આ બ્રાઉઝર ડેસ્કટોપ નોટિફિકેશન સપોર્ટ નથી કરતો.",
+  "NOTIFICATION_DINIED": "તમે નોટિફિકેશન પરવાનગી નકારી છે. બ્રાઉઝર સેટિંગ્સમાં તેની પરવાનગી આપો.",
+  "FIRST_TASK_PLACEHOLDER": "એક કાર્ય યાદિ વિકસો",
+  "ALERT_GPT_4_DISABLED": "તમારો API કી GPT-4 પર્યાવરણમાં પ્રવેશની હકો નથી. GPT-4 કર્યાના બદલે વધુ મોડલ પસંદ કરો અને તેને ચલાવો.",
+  "USER_INPUT_PLACEHOLDER": "અહિંયા તમારો જવાબ દાખલ કરો...",
+  "ERROR_CREATING_TASKS": "કામો બનાવવાની ભૂલ",
+  "EXAMPLE_OBJECTIVE_1": "પ્યારિસ માં આવતા ૩ દિવસની હવામાન અહ્વાલ લખો",
+  "EXAMPLE_OBJECTIVE_2": "ગ્પ્ટી-3.5-ટર્બો-0613 મોડેલની શોધ",
+  "EXAMPLE_OBJECTIVE_3": "વપરાશકર્તાના પસંદગીતા કેટેગરીમાં તાજેતરની સમાચાર આપો",
+  "EXAMPLES": "ઉદાહરણો"
+}

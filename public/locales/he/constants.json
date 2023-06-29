@@ -1,0 +1,23 @@
+{
+  "DARK": "אפל",
+  "FEEDBACK_MESSAGE": "כפתור זה משתף את תוצאות הביצוע עם המפתח.",
+  "FEEDBACK_SUBMITTED_TOAST": "תודה! ",
+  "GPT_4_WARNING": "🚨 שימוש ב-GPT-4 שעלול להיות יקר אז עקוב אחר העלויות שלך!",
+  "INFINITY": "אינסוף",
+  "LIGHT": "אוֹר",
+  "SYSTEM": "מערכת",
+  "UNTIL_ALL_TASKS_COMPLETED": "עד להשלמת כל המשימות",
+  "NOTIFICATION": "התראה",
+  "NOTIFICATION_LABEL": "🔔 כל המשימות הושלמו",
+  "NOTIFICATION_TITLE": "המשימה הושלמה!",
+  "NOTIFICATION_NOT_SUPPORTED": "דפדפן זה אינו תומך בהתראות שולחן העבודה.",
+  "NOTIFICATION_DINIED": "דחית את הרשאת ההתראה. אנא אפשר זאת בהגדרות הדפדפן.",
+  "FIRST_TASK_PLACEHOLDER": "פיתוח רשימת משימות",
+  "ALERT_GPT_4_DISABLED": "המפתח של ה- API שלך אינו מכיל הרשאות גישה ל-GPT-4. אנא בחר דגם אחר מלבד GPT-4 והריץ אותו.",
+  "USER_INPUT_PLACEHOLDER": "הכנס את התשובה שלך כאן...",
+  "ERROR_CREATING_TASKS": "שגיאה ביצירת משימות.",
+  "EXAMPLE_OBJECTIVE_1": "כתוב דוח מזג האוויר לשלושת הימים הבאים בפריז",
+  "EXAMPLE_OBJECTIVE_2": "חקור את הדגם gpt-3.5-turbo-0613",
+  "EXAMPLE_OBJECTIVE_3": "דווח על אחרונות בקטגוריה המועדפת של המשתמש",
+  "EXAMPLES": "דוגמאות"
+}
